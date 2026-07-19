@@ -1,3 +1,15 @@
+## 📚 Research Publication
+
+This project is based on our IEEE-published research paper.
+
+**Title:**
+**Automated Detection of Non-Helmeted Motorcyclists and License Plate Recognition using YOLOv8 and PaddleOCR**
+
+**Published in:**
+IEEE
+
+**Paper Link:**
+https://ieeexplore.ieee.org/document/11307581
 # 🚀 Automated Detection of Non-Helmeted Motorcyclists and License Plate Recognition using YOLOv8 & PaddleOCR
 
 ## 📖 Overview
