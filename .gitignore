@@ -1,0 +1,36 @@
+# Dataset
+helmet-lincense-plate-detection.v24i.yolov8/
+
+# Output folders
+outputs/
+runs/
+
+# Trained models
+*.pt
+*.h5
+*.weights
+
+# Videos
+*.mp4
+*.avi
+
+# Zip files
+*.zip
+
+# Generated images
+no_helmet_lp_frame*.jpg
+violation_plate*.jpg
+
+# CSV output
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env
